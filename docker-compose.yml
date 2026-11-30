@@ -1,0 +1,22 @@
+# Levanta solo la base de datos MySQL para desarrollo:  docker compose up -d
+# Si ya tienes MySQL instalado en tu equipo (puerto 3306), puedes omitir Docker.
+services:
+  db:
+    image: mysql:8.4
+    container_name: glamour-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: glamour_style
+    ports:
+      - "3306:3306"
+    volumes:
+      - glamour-db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  glamour-db-data:

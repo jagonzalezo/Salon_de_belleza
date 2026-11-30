@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", "Aptos", "Segoe UI", sans-serif;
+  color: #382832;
+  background: #fcf8f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --salon-ink: #382832;
+  --salon-muted: #806e78;
+  --salon-berry: #a64f70;
+  --salon-berry-dark: #843b59;
+  --salon-blush: #f7e9ed;
+  --salon-cream: #fcf8f7;
+  --salon-line: #eee1e4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--salon-cream);
+  color: var(--salon-ink);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(166, 79, 112, 0.38);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #fff;
+  background: #a64f70;
+}

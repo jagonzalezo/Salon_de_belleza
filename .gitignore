@@ -1,0 +1,28 @@
+# Secretos (NUNCA subir)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Excluido por contener información personal
+docs/Documento_Desarrollo_Glamour_Style.docx
+
+# Backend (Gradle / Kotlin)
+backend/build/
+backend/.gradle/
+backend/.kotlin/
+backend/out/
+
+# Frontend (Vite)
+frontend/node_modules/
+frontend/dist/
+
+# IDEs y sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

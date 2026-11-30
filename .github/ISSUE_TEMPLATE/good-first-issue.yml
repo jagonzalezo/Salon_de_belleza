@@ -1,0 +1,36 @@
+name: Good first issue
+description: Propuesta de mejora sencilla y accesible para empezar a contribuir.
+labels: ["good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por contribuir a Glamour & Style.
+        Esta plantilla está pensada para tareas pequeñas, claras y fáciles de revisar.
+  - type: input
+    id: title
+    attributes:
+      label: Título breve
+      placeholder: Mejorar validación del formulario de registro
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción
+      placeholder: Explica qué problema quieres resolver y cómo lo harías.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos sugeridos
+      placeholder: |
+        1. Revisar el flujo actual.
+        2. Implementar el cambio.
+        3. Validar con build correspondiente.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterio de aceptación
+      placeholder: La funcionalidad queda validada y el cambio es comprensible para otros colaboradores.
