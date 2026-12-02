@@ -43,6 +43,7 @@ Leyenda: `[x]` hecho · `[ ]` pendiente
 ## Fase 6 – Estilista
 - [x] Ver solo sus citas asignadas, por servicio.
 - [x] Detalle de la cita: fecha y hora, cliente, servicio, observaciones (solo lectura).
+- [x] Finalizar una cita asignada desde el perfil de estilista.
 
 ## Fase 7 – Cierre y comunidad
 - [x] README con capturas de pantalla y guion para el video de demostración.

@@ -134,6 +134,7 @@ class CitaController(
 
     @PatchMapping("/{id}/finalizar")
     @PreAuthorize("hasRole('ESTILISTA')")
+    @Transactional
     fun finalizarCita(
         @PathVariable id: Int,
         authentication: Authentication
